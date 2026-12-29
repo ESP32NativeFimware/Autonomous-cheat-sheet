@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCD Control</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        h1 {
+            font-size: clamp(2rem, 8vw, 4rem);
+            font-weight: 800; color: #fff; margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(0,255,255,.8), 0 0 40px rgba(0,255,255,.4);
+        }
+        form { display: flex; gap: 10px; }
+        input[type="text"] {
+            padding: 12px 16px; font-size: 1.2rem; border: none; border-radius: 8px;
+            width: 260px; outline: none;
+        }
+        button {
+            padding: 12px 24px; font-size: 1.2rem; border: none; border-radius: 8px;
+            background: #00ffff; color: #1a1a2e; font-weight: 700; cursor: pointer;
+        }
+        button:hover { background: #00cccc; }
+    </style>
+</head>
+<body>
+    <h1>LCD1602</h1>
+    <form method="GET" action="/" accept-charset="UTF-8">
+        <input type="text" name="t" maxlength="32" placeholder="Введите текст..." required>
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
